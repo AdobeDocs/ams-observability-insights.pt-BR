@@ -14,7 +14,7 @@ Bem-vindo ao SQL. Neste tutorial, você escreverá suas primeiras consultas, con
 ### Antes de começar
 
 - Você precisa de acesso aos Insights de observação e, pelo menos, um locatário do cliente que envia rastreamentos ou métricas.
-- Selecione esse **cliente** no alternador de locatário. O SQL não é executado enquanto **Todas as contas** estiverem selecionadas.
+- Select que **cliente** no alternador de locatário. O SQL não é executado enquanto **Todas as contas** estiverem selecionadas.
 - Abra **Explorar** e alterne para a guia **SQL**. Use **Executar** (⌘/Ctrl + Enter) após cada consulta.
 
 ### Consultar eventos com `SELECT`, `FROM` e `LIMIT`
