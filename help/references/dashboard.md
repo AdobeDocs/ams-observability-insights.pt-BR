@@ -40,7 +40,7 @@ ht-degree: 4%
 |                 | [13. Solução de problemas](#13-troubleshooting) | Cada mensagem de erro, o que ela significa e como corrigi-la |
 |                 | [14. Apêndice](#14-appendix) | Limites, formato de arquivo de exportação, folha de características de uma página |
 
-&#x200B;# Introdução
+# Introdução
 
 ## &#x200B;1. Introdução ao SQL: o idioma da telemetria
 
@@ -371,7 +371,7 @@ Os gráficos funcionam bem por conta própria, mas os painéis os reúnem. Um pa
 
 #### Etapa 1: antes de começar
 
-- **Selecione um único cliente** no alternador de locatário. **Criar painel** está desabilitado enquanto **Todas as contas** está selecionado. O SQL não pode ser executado no locatário de demonstração.
+- **O Select é um único cliente** no alternador de locatário. **Criar painel** está desabilitado enquanto **Todas as contas** está selecionado. O SQL não pode ser executado no locatário de demonstração.
 - **Funções.** Qualquer pessoa com acesso ao painel pode adicionar, editar e salvar widgets. Criar ou editar **variáveis** e inspecionar a consulta de um widget é limitado a **administradores da organização** e **superadministradores**.
 
 #### Etapa 2: criar o painel
@@ -441,7 +441,7 @@ Clique em **Adicionar widget**. A caixa de diálogo tem três modos: **Consulta 
 
 ### Escolha o gráfico correto
 
-| Forma de consulta | Melhor gráfico | Por que |
+| Forma de consulta | Melhor gráfico | Por quê |
 | ------------------------------------------------- | ------------------- | ---------------------------------------------- |
 | Uma agregação, não `FACET`, não `TIMESERIES` | **Número** | Um único bloco de KPI; adicione limites. |
 | Agregado + `TIMESERIES` | **Linha** / **Área** | Uma tendência; uma série por valor de faceta. |
@@ -505,7 +505,7 @@ Uma fórmula combina 2-6 consultas SQL nomeadas aritmeticamente, por exemplo `(e
 
 [↑ Voltar ao início](#top)
 
-&#x200B;# Referência
+# Referência
 
 ## &#x200B;4. Referência SQL
 
@@ -1194,7 +1194,7 @@ Cada entidade com curadoria envolve uma métrica OpenTelemetry com o filtro e a 
 
 [↑ Voltar ao início](#top)
 
-&#x200B;# Tutoriais
+# Tutoriais
 
 ## &#x200B;6. Tutorial 1: Suas primeiras consultas
 
@@ -1205,7 +1205,7 @@ Bem-vindo ao SQL. Neste tutorial, você escreverá suas primeiras consultas, con
 ### Antes de começar
 
 - Você precisa de acesso aos Insights de observação e, pelo menos, um locatário do cliente que envia rastreamentos ou métricas.
-- Selecione esse **cliente** no alternador de locatário. O SQL não é executado enquanto **Todas as contas** estiverem selecionadas.
+- Select que **cliente** no alternador de locatário. O SQL não é executado enquanto **Todas as contas** estiverem selecionadas.
 - Abra **Explorar** e alterne para a guia **SQL**. Use **Executar** (⌘/Ctrl + Enter) após cada consulta.
 
 ### 6.1 Consultar eventos com `SELECT`, `FROM` e `LIMIT`
@@ -1660,7 +1660,7 @@ As variáveis permitem que um painel sirva a muitos serviços, camadas ou limite
 | Valores múltiplos `checkout`, `cart` | `'checkout', 'cart'` |
 | Número `500` | `500` |
 | Valor contendo `'` | Escapado como `''` |
-| Nada selecionado | O widget aguarda e mostra _Selecionar um valor para{{svc}}_ |
+| Nada selecionado | O widget aguarda e mostra ao _Select um valor para{{svc}}_ |
 
 ```text
 WHERE service = {{svc}}            single select
@@ -1828,7 +1828,7 @@ SELECT percentile(duration, 95) AS p95 FROM Transaction FACET host ORDER BY p95 
 
 [↑ Voltar ao início](#top)
 
-&#x200B;# Exemplos
+# Exemplos
 
 ## &#x200B;10. Guia de consulta
 
@@ -3385,7 +3385,7 @@ SELECT count(*) AS calls, percentile(duration, 95) AS p95, count(*) FILTER (WHER
 
 [↑ Voltar ao início](#top)
 
-&#x200B;# Operar
+# Operar
 
 ## &#x200B;12. Desempenho
 
@@ -3446,7 +3446,7 @@ Mensagens de erro aparecem no editor quando você **Valida** ou **Executa** uma 
 | `Query 'x' must select exactly one metric…` | A subconsulta tem duas agregações | Uma agregação por subconsulta. |
 | `Unknown query name 'x' - must be one of: …` | A fórmula faz referência a um nome ausente | Corresponder nomes exatamente (diferencia maiúsculas de minúsculas). |
 | **Falha ao salvar** | Uma consulta de widget é inválida no lado do servidor (frequentemente `{{var}}`) | Abra cada widget editado recentemente e **execute**; corrija ou remova o widget inválido. |
-| _Selecione um valor para{{x}}_ | A variável não tem seleção | Escolha um valor na barra de variáveis. |
+| _Select um valor para{{x}}_ | A variável não tem seleção | Escolha um valor na barra de variáveis. |
 | _Nenhuma atividade nos últimos ..._ | Nenhuma linha na janela | Amplie a janela; verifique os filtros com uma consulta de descoberta ([Descoberta de dados](#101-data-discovery)). |
 | Linhas quebradas em pontos | Compartimento menor que a cadência de dados | Use `TIMESERIES AUTO` (≥ 2 min) ou um gráfico de barras. |
 | Faceta mostra um grupo de sequência vazia | Atributo ausente em algumas linhas | Adicionar `WHERE attr != ''`. |
