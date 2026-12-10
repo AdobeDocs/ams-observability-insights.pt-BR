@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e0cc17c9d725cad021ba99da4332bca176eae6db
+source-git-commit: cad98d9f9730d57443e35b7fe1ef10cea58aabe8
 workflow-type: tm+mt
 source-wordcount: '741'
 ht-degree: 0%
@@ -26,7 +26,7 @@ Se você for responsável pela confiabilidade do serviço, resposta a incidentes
 
 ## Whitepaper de Insights de Observabilidade
 
-[Baixe o white paper de Insights de observação](v2-assets/Observability_Insights_Overview.pdf)
+[Baixe o white paper de Insights de observação](v2-assets/Observability_Insights_Overview1.pdf)
 
 ## Por que as equipes usam os Insights de observação? {#why-teams-use-observability-insights}
 
